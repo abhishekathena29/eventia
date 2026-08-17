@@ -1,0 +1,6 @@
+{
+  "name": "Eventia",
+  "description": "The luxury student-opportunity platform. A high-fashion, editorial sanctuary where students discover, save, register for, and track elite fellowships, hackathons, summits, and internships.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

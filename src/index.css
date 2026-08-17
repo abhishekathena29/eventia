@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Josefin+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Syne:wght@400..800&family=Calistoga&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary-brand: var(--primary);
+  --color-bg-brand: var(--background);
+  --color-surface-brand: var(--surface);
+  --color-accent-brand: var(--accent);
+  --color-text-brand: var(--text);
+  --color-muted-brand: var(--muted);
+  
+  --font-symphony: "Playfair Display", "Symphony", serif;
+  --font-perandory: "Bebas Neue", "Perandory Compressed", sans-serif;
+  --font-tan-nimbus: "Syne", "TAN Nimbus", "Calistoga", serif;
+  --font-josefin: "Josefin Sans", sans-serif;
+
+  --font-serif: "Playfair Display", "Symphony", serif;
+  --font-sans: "Josefin Sans", sans-serif;
+  --font-sans-alt: "Bebas Neue", "Perandory Compressed", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: "Josefin Sans", sans-serif;
+    transition: background-color 0.5s cubic-bezier(0.16, 1, 0.3, 1), 
+                color 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+/* Custom typography classes matching requested system */
+.vibe-display {
+  font-family: "Playfair Display", "Symphony", serif;
+  font-size: 64px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.05;
+}
+@media (min-width: 640px) {
+  .vibe-display {
+    font-size: 80px;
+  }
+}
+
+.vibe-h1 {
+  font-family: "Playfair Display", "Symphony", serif;
+  font-size: 44px;
+  font-weight: 500;
+  letter-spacing: normal;
+  line-height: 1.15;
+}
+@media (min-width: 640px) {
+  .vibe-h1 {
+    font-size: 52px;
+  }
+}
+
+.vibe-h2, .card-title {
+  font-family: "Bebas Neue", "Perandory Compressed", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+}
+@media (min-width: 640px) {
+  .vibe-h2, .card-title {
+    font-size: 22px;
+  }
+}
+
+.vibe-eyebrow, .descriptive-label {
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+@media (min-width: 640px) {
+  .vibe-eyebrow, .descriptive-label {
+    font-size: 14px;
+  }
+}
+
+.vibe-body, .main-body {
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.7;
+  letter-spacing: 0.005em;
+}
+@media (min-width: 640px) {
+  .vibe-body, .main-body {
+    font-size: 17px;
+  }
+}
+
+.vibe-button, .micro-text {
+  font-family: "Bebas Neue", "Perandory Compressed", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  text-transform: capitalize;
+}
+@media (min-width: 640px) {
+  .vibe-button, .micro-text {
+    font-size: 14px;
+  }
+}
+
+.hero-statement {
+  font-family: "Playfair Display", "Symphony", serif;
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.feature-callout {
+  font-family: "Bebas Neue", "Perandory Compressed", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+}
+
+.accent-emphasis {
+  font-family: "Syne", "TAN Nimbus", "Calistoga", serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+/* Luxury visual accents */
+.text-small-caps {
+  font-variant: all-small-caps;
+  text-transform: lowercase;
+  letter-spacing: 0.14em;
+}
+
+.fade-edge-horizontal {
+  mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+}
+
+.gradient-under-active {
+  background: linear-gradient(to right, var(--primary), var(--accent));
+}
+
+.frosted-header {
+  background: color-mix(in srgb, var(--background) 75%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
